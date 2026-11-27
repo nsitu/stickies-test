@@ -1,13 +1,12 @@
 // YOUR MIND - LOCAL BACKEND
 
 // MOODBOARD BACKEND
-
+ 
 const express = require("express");
-const { MongoClient } = require("mongodb");
-const path = require("path");
+const { MongoClient } = require("mongodb"); 
 
 const app = express();
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 // MongoDB configuration
 
